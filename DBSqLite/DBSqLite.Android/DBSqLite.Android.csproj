@@ -40,6 +40,11 @@
     <BundleAssemblies>false</BundleAssemblies>
     <MandroidI18n />
     <AndroidCreatePackagePerAbi>true</AndroidCreatePackagePerAbi>
+    <AndroidKeyStore>true</AndroidKeyStore>
+    <AndroidSigningKeyStore>C:\Program Files\Java\jdk-11.0.30\keytool.jks</AndroidSigningKeyStore>
+    <AndroidSigningStorePass>benyo2310.</AndroidSigningStorePass>
+    <AndroidSigningKeyAlias>benyo</AndroidSigningKeyAlias>
+    <AndroidSigningKeyPass>benyo2310.</AndroidSigningKeyPass>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
     <DebugSymbols>true</DebugSymbols>

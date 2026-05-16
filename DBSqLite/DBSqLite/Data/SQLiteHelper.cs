@@ -22,11 +22,11 @@ namespace DBSqLite.Data
         {
             if(Est.EstudianteId == 0)
             {
-                return db.InsertAsync(Est);
+                return db.UpdateAsync(Est);
             }
             else
             {
-                return null;
+                return  db.InsertAsync(Est);
             }
         }
 
@@ -35,9 +35,14 @@ namespace DBSqLite.Data
             return db.Table<Estudiante>().ToListAsync();
         }
 
-        public Task<Estudiante> ObtenerEstudianteAsync(int Estudianteid)
+        public Task<Estudiante> ObtenerEstudianteporIdAsync(int Estudianteid)
         {
             return db.Table<Estudiante>().Where(a => a.EstudianteId == Estudianteid).FirstOrDefaultAsync();
+        }
+
+        public Task<int> EliminarEstudianteAsync(Estudiante Est)
+        {
+            return db.DeleteAsync(Est);
         }
     }
 }
